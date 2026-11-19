@@ -1,9 +1,9 @@
 ---
-name: Nginx Proxy Manager
-version: dev
+name: Nginx Proxy Manager (patched fork)
+version: 4.1.1-nginx1.31.9
 slug: nginxproxymanager
 description: Manage Nginx proxy hosts with a simple, powerful interface
-url: https://github.com/hassio-addons/app-nginx-proxy-manager
+url: https://github.com/JarneDel/app-nginx-proxy-manager
 webui: http://[HOST]:[PORT:81]
 startup: services
 init: false
