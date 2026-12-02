@@ -1,6 +1,6 @@
 ---
 name: Nginx Proxy Manager (patched fork)
-version: 4.1.1-nginx1.31.9
+version: 4.1.1-nginx1.31.9-1
 slug: nginxproxymanager
 description: Manage Nginx proxy hosts with a simple, powerful interface
 url: https://github.com/JarneDel/app-nginx-proxy-manager
@@ -16,6 +16,6 @@ ports:
   81/tcp: 81
   443/tcp: 443
 map:
-  - addon_config:rw
+  - app_config:rw
 backup_exclude:
   - "*/logs"
